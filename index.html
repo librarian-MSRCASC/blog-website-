@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Digital Library | MSRCASC Library &amp; Information Centre, Bengaluru</title>
+  <meta name="description" content="Find question papers (UG and PG, autonomous and earlier schemes), e-resources, NDLI access and contact details for the Library &amp; Information Centre of M.S. Ramaiah College of Arts, Science &amp; Commerce (Autonomous), Bengaluru.">
+  <meta name="theme-color" content="#1a1640">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MSRCASC Digital Library: question papers, e-resources and more">
+  <meta property="og:description" content="Choose your course and open its question-paper folder in seconds. Library &amp; Information Centre, M.S. Ramaiah College of Arts, Science &amp; Commerce (Autonomous).">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Library",
+    "name": "MSRCASC Library & Information Centre",
+    "parentOrganization": { "@type": "CollegeOrUniversity", "name": "M.S. Ramaiah College of Arts, Science & Commerce (Autonomous)", "url": "https://www.msrcasc.edu.in/" },
+    "email": "librarian@msrcasc.edu.in",
+    "telephone": "+918023600966",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "7th Main Rd, MSRIT, M S R Nagar, Mathikere",
+      "addressLocality": "Bengaluru",
+      "addressRegion": "Karnataka",
+      "postalCode": "560054",
+      "addressCountry": "IN"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ============ ALERT BAR ============ -->
+  <div class="alert" role="region" aria-label="Notice">
+    <div class="wrap">
+      <b>Notice:</b>
+      <strong>Question paper archive for UG and PG, autonomous and earlier schemes</strong>
+      <a href="https://www.msrcasc.edu.in/" target="_blank" rel="noopener">Visit the college website</a>
+    </div>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="top">
+    <div class="wrap bar">
+      <a class="brand" href="#top" aria-label="MSRCASC Library &amp; Information Centre, home">
+        <img class="brand-logo" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmrplUeM7olV4MBgHG7G4tVM4hwWKNe5DlR0ngV3aWQGoUrPZWbLmD2azT_9UDt_UeR5WjtBkV8b9uyYzVWm2m4OK0UoEx0ILcySo2pcscLMYWfsX-k00sMsayCtUiiDfRZLJ_omSArSkjLNJhBrwcKQJjmFWkgYF1RYPdy67yfFngKLZQrcogm46C8HE/s763/rcasc-_Autonomous-removebg-preview.png" alt="Ramaiah College of Arts, Science &amp; Commerce (Autonomous)" width="104" height="44" onerror="this.style.display='none'">
+        <span class="brand-text"><strong>Digital Library</strong><small>Library &amp; Information Centre</small></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="#papers">Question Papers</a>
+        <a href="#resources">E-Resources</a>
+        <a href="#collections">Collections</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="wrap">
+        <h1 id="heroTitle">Question Papers &amp; E-Resources</h1>
+        <p class="lede">Previous question papers, e-resources and services from the Library &amp; Information Centre. Choose your course, then open its folder.</p>
+
+        <form class="hero-search" id="heroForm" role="search" autocomplete="off">
+          <label class="sr" for="heroInput">Search for your course</label>
+          <input id="heroInput" type="search" placeholder="Search a course, e.g. BCom or MBA" role="combobox" aria-expanded="false" aria-controls="heroList" aria-autocomplete="list" enterkeyhint="search">
+          <kbd class="kbd" aria-hidden="true">/</kbd>
+          <button class="btn btn-orange" type="submit" aria-label="Search">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <span>Search</span>
+          </button>
+          <ul class="suggest" id="heroList" role="listbox" hidden></ul>
+        </form>
+
+        <div class="chips-row" aria-label="Popular searches">
+          <span>Popular</span>
+          <button type="button" class="chip" data-q="BCom">BCom</button>
+          <button type="button" class="chip" data-q="BBA">BBA</button>
+          <button type="button" class="chip" data-q="BCA">BCA</button>
+          <button type="button" class="chip" data-q="BA">BA</button>
+          <button type="button" class="chip" data-q="MBA">MBA</button>
+          <button type="button" class="chip" data-q="MCA">MCA</button>
+          <button type="button" class="chip" data-q="MSc">MSc</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <!-- ============ STATS ============ -->
+      <div class="stats" aria-label="Archive summary">
+        <div class="stat"><strong id="statTotal">26</strong><span>Course folders</span></div>
+        <div class="stat"><strong id="statAuto">14</strong><span>Autonomous</span></div>
+        <div class="stat"><strong id="statNon">12</strong><span>Earlier scheme</span></div>
+        <div class="stat"><strong id="statAreas">5</strong><span>Subject areas</span></div>
+      </div>
+
+      <!-- ============ QUICK ACCESS ============ -->
+      <section class="quick" aria-label="Quick access">
+        <div class="cards">
+          <a class="card" href="#papers">
+            <span class="avatar" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></span>
+            <span class="card-body"><span class="card-title">Question Papers</span><span class="card-sub">UG &amp; PG, by course</span></span>
+          </a>
+          <a class="card" href="#resources">
+            <span class="avatar" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+            <span class="card-body"><span class="card-title">E-Resources</span><span class="card-sub">e-journals, e-books, databases</span></span>
+          </a>
+          <a class="card" href="https://ndl.iitkgp.ac.in/" target="_blank" rel="noopener">
+            <span class="avatar" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span>
+            <span class="card-body"><span class="card-title">NDL India &#8599;</span><span class="card-sub">One library, all of India</span></span>
+          </a>
+          <a class="card" href="https://drive.google.com/file/d/1prspBPU6oS8SYi8MU7dPKsTGLVJ9A_uy/view?usp=sharing" target="_blank" rel="noopener">
+            <span class="avatar" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="m10 8.5 5 2.5-5 2.5zM8 21h8M12 17v4"/></svg></span>
+            <span class="card-body"><span class="card-title">Orientation &#8599;</span><span class="card-sub">New to the library? Start here</span></span>
+          </a>
+          <a class="card" href="#contact">
+            <span class="avatar" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+            <span class="card-body"><span class="card-title">Ask a Librarian</span><span class="card-sub">Email, call or visit</span></span>
+          </a>
+        </div>
+      </section>
+
+      <!-- ============ QUESTION PAPER FINDER ============ -->
+      <section class="section" id="papers" aria-labelledby="papersTitle">
+        <header class="section-head">
+          <h2 id="papersTitle">Select your course</h2>
+          <p>Choose a scheme, level and subject area, or search by course name. Each card opens that course's Google Drive folder.</p>
+        </header>
+
+        <div class="panel" role="group" aria-label="Filters">
+          <div class="panel-row">
+            <span class="panel-label" id="lblScheme">Scheme</span>
+            <div class="pills" id="segScheme" role="group" aria-labelledby="lblScheme">
+              <button type="button" class="pill" data-v="Autonomous" aria-pressed="true">Autonomous</button>
+              <button type="button" class="pill" data-v="Non-Autonomous" aria-pressed="false">Non-Autonomous</button>
+              <button type="button" class="pill" data-v="all" aria-pressed="false">Both</button>
+            </div>
+          </div>
+          <div class="panel-row">
+            <span class="panel-label" id="lblLevel">Level</span>
+            <div class="pills" id="segLevel" role="group" aria-labelledby="lblLevel">
+              <button type="button" class="pill" data-v="all" aria-pressed="true">All levels</button>
+              <button type="button" class="pill" data-v="UG" aria-pressed="false">UG</button>
+              <button type="button" class="pill" data-v="PG" aria-pressed="false">PG</button>
+            </div>
+          </div>
+          <div class="panel-row">
+            <span class="panel-label" id="lblArea">Area</span>
+            <div class="pills" id="areaChips" role="group" aria-labelledby="lblArea"></div>
+          </div>
+          <div class="panel-row">
+            <label class="panel-label" for="finderInput">Search</label>
+            <div class="panel-search"><input id="finderInput" type="search" placeholder="or search, e.g. BCA or Chemistry" autocomplete="off"></div>
+          </div>
+        </div>
+
+        <div class="finder-status">
+          <p id="resultCount" aria-live="polite"></p>
+          <button type="button" class="link-btn" id="resetBtn" hidden>Reset filters</button>
+        </div>
+
+        <ul class="cards paper-grid" id="paperGrid"></ul>
+
+        <div class="empty" id="emptyState" hidden>
+          <h3>No folder matches that search</h3>
+          <p>Try a shorter name, switch to <strong>Both</strong> schemes, or ask the librarian if the papers you need are not listed.</p>
+          <div class="empty-actions">
+            <button type="button" class="btn btn-primary btn-sm" id="emptyReset">Clear filters</button>
+            <a class="btn btn-ghost btn-sm" href="mailto:librarian@msrcasc.edu.in?subject=Question%20paper%20request">Email the librarian</a>
+          </div>
+        </div>
+
+        <p class="hint">Tip: tap the star on a card to pin your course to the top. It is remembered on this device.</p>
+      </section>
+    </div>
+
+    <!-- ============ E-RESOURCES ============ -->
+    <section class="section white" id="resources" aria-labelledby="resTitle">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 id="resTitle">Digital resources</h2>
+          <p>Journals, books and databases for students, faculty and researchers, through the college library and national programmes.</p>
+        </header>
+
+        <div class="res-grid">
+          <a class="res feature" href="https://ndl.iitkgp.ac.in/" target="_blank" rel="noopener">
+            <span class="tag">National programme</span>
+            <h3>National Digital Library of India</h3>
+            <p>One library for all of India. Search and read learning resources from across the country in a single place.</p>
+            <span class="cta">Open NDL India &#8599;</span>
+          </a>
+
+          <a class="res" href="https://www.msrcasc.edu.in/library-page" target="_blank" rel="noopener">
+            <span class="tag">College library page</span>
+            <h3>E-Resources</h3>
+            <p>E-journals, e-databases, abstracts and indexes available through the UGC-INFO initiatives.</p>
+            <span class="cta">Browse e-resources &#8599;</span>
+          </a>
+
+          <div class="res">
+            <span class="tag">In the Digital Library</span>
+            <h3>Also available</h3>
+            <ul class="tick">
+              <li>Syllabus: UG &amp; PG</li>
+              <li>Institutional repositories</li>
+              <li>e-Journals &amp; eBooks</li>
+              <li>Project reports (up to abstract level)</li>
+            </ul>
+            <a class="cta" href="mailto:librarian@msrcasc.edu.in?subject=Digital%20Library%20access">Request access by email &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COLLECTIONS ============ -->
+    <section class="section" id="collections" aria-labelledby="colTitle">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 id="colTitle">What the library holds</h2>
+          <p>A print collection backed by digital access and national networks.</p>
+        </header>
+
+        <div class="cards col-grid">
+          <article class="card col-card">
+            <span class="avatar" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span>
+            <h3>Print &amp; media</h3>
+            <p>Books, CDs and DVDs, plus current national and international journals and periodicals.</p>
+          </article>
+          <article class="card col-card">
+            <span class="avatar" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+            <h3>Digital library</h3>
+            <p>Digital content and institutional resources, with electronic resources also held on CD-ROM and audio cassette.</p>
+          </article>
+          <article class="card col-card">
+            <span class="avatar" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="m8.2 10.8 7.6-3.6M8.2 13.2l7.6 3.6"/></svg></span>
+            <h3>National networks</h3>
+            <p>Active in the UGC's INFLIBNET and INFONET initiatives, so scholarly resources reach students and researchers.</p>
+          </article>
+          <article class="card col-card">
+            <span class="avatar" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><rect x="7" y="7" width="10" height="10" rx="2"/></svg></span>
+            <h3>Library software</h3>
+            <p>Resources and services are managed with Libsoft Version 12.0.0.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section white about" id="about" aria-labelledby="aboutTitle">
+      <div class="wrap about-grid">
+        <div class="about-copy">
+          <h2 id="aboutTitle">A pillar of academic excellence</h2>
+          <p>The Library &amp; Information Centre is one of the key pillars of the college's academic excellence. Embracing advances in Information and Communication Technologies, it has grown into a centre for learning, teaching and research.</p>
+          <p>Its collection of books, CDs, DVDs and the latest national and international journals serves the varied information needs of students, faculty and researchers, supported by digital resources from UGC's INFLIBNET and INFONET programmes.</p>
+          <div class="about-actions">
+            <a class="btn btn-primary" href="https://drive.google.com/file/d/1prspBPU6oS8SYi8MU7dPKsTGLVJ9A_uy/view?usp=sharing" target="_blank" rel="noopener">Orientation slides &#8599;</a>
+            <a class="btn btn-ghost" href="https://www.msrcasc.edu.in/" target="_blank" rel="noopener">College website &#8599;</a>
+          </div>
+        </div>
+
+        <figure class="card founder">
+          <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7J77FLtWMGyl_wozpXjgRN7qqd9nUC_UenagUIBvHQYhnF-_o85kMBShct3sNkZLrnA2Ve2rt_3gsoDpPIrmWmK5QHhGfyKVOXipah9HCa-tcbfMhdMVh-rzPd10wPeWM1Xa8CEiuG3kZ_axwDj6BjfzjpEADLz6m6Q3G2zuYxqUzEIhZfGLHRk19O4I/s507/msr-removebg-preview.png" alt="Portrait of Dr. M.S. Ramaiah" width="200" height="194" loading="lazy" onerror="this.parentElement.hidden=true">
+          <figcaption><strong>Dr. M.S. Ramaiah, FIAE</strong><span>1922 &ndash; 1997</span><em>&ldquo;A True Karma Yogi&rdquo;</em></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact" aria-labelledby="contactTitle">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 id="contactTitle">Talk to the librarian</h2>
+          <p>Questions about a paper, a resource or your library account? Reach the Library &amp; Information Centre directly.</p>
+        </header>
+
+        <div class="contact-grid">
+          <div class="contact-cards">
+            <div class="card c-card">
+              <span class="c-label">Email</span>
+              <a class="c-value" href="mailto:librarian@msrcasc.edu.in">librarian@msrcasc.edu.in</a>
+              <button type="button" class="link-btn" id="copyEmail">Copy address</button>
+            </div>
+            <div class="card c-card">
+              <span class="c-label">Phone</span>
+              <a class="c-value" href="tel:+918023600966">+91 80 2360 0966</a>
+              <span class="c-note">Also 8597 &middot; Ext 213 / 228</span>
+            </div>
+            <div class="card c-card">
+              <span class="c-label">Visit</span>
+              <address class="c-value">M.S. Ramaiah College of Arts, Science &amp; Commerce<br>7th Main Rd, MSRIT, M S R Nagar, Mathikere<br>Bengaluru, Karnataka 560054</address>
+              <a class="link-btn" href="https://maps.google.com/maps?q=Ramaiah+Institute+Of+Technology+Ms+Ramaiah+College+Of+Arts+Science+%26+Commerce,+7th+Main+Rd,+MSRIT,+M+S+R+Nagar,+Mathikere,+Bengaluru,+Karnataka+560054,+India" target="_blank" rel="noopener">Get directions &#8599;</a>
+            </div>
+          </div>
+
+          <div class="map">
+            <iframe title="Map showing M.S. Ramaiah College of Arts, Science and Commerce" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Ramaiah+Institute+Of+Technology+Ms+Ramaiah+College+Of+Arts+Science+%26+Commerce,+7th+Main+Rd,+MSRIT,+M+S+R+Nagar,+Mathikere,+Bengaluru,+Karnataka+560054,+India&z=15&output=embed"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="wrap foot-grid">
+      <div>
+        <h4>Library &amp; Information Centre</h4>
+        <p>M.S. Ramaiah College of Arts, Science &amp; Commerce (Autonomous)<br>7th Main Rd, MSRIT, M S R Nagar, Mathikere, Bengaluru 560054, Karnataka, India.</p>
+      </div>
+      <div>
+        <h4>Quick links</h4>
+        <div class="links">
+          <a href="#papers">Question papers</a>
+          <a href="#resources">E-resources</a>
+          <a href="https://www.msrcasc.edu.in/" target="_blank" rel="noopener">msrcasc.edu.in</a>
+          <a href="https://ndl.iitkgp.ac.in/" target="_blank" rel="noopener">NDL India</a>
+          <a href="mailto:librarian@msrcasc.edu.in">librarian@msrcasc.edu.in</a>
+        </div>
+      </div>
+      <div>
+        <h4>About this archive</h4>
+        <p>Papers are hosted by the library on Google Drive and organised here by scheme, level and subject area. For a missing paper, contact the librarian.</p>
+      </div>
+    </div>
+    <div class="wrap foot-bottom">
+      <span>&copy; <span id="year">2026</span> Library &amp; Information Centre, MSRCASC</span>
+      <a href="#top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
