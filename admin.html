@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Admin | MSRCASC Digital Library</title>
+  <meta name="theme-color" content="#1a1640">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="assets/admin.css">
+</head>
+<body class="admin-page">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="/" aria-label="Back to the Digital Library">
+        <span class="brand-text"><strong>Digital Library</strong><small>Admin &middot; Question papers</small></span>
+      </a>
+      <div class="bar-actions">
+        <a class="bar-link" href="/">View site</a>
+        <button type="button" class="bar-link" id="logoutBtn" hidden>Sign out</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="wrap admin-main">
+    <noscript><p class="notice warn">This page needs JavaScript.</p></noscript>
+
+    <!-- setup problems, shown by admin.js -->
+    <div class="notice warn" id="setupNotice" hidden></div>
+
+    <!-- ============ SIGN IN ============ -->
+    <section class="card-box narrow" id="loginBox" hidden aria-labelledby="loginTitle">
+      <h1 id="loginTitle">Library staff sign-in</h1>
+      <p class="muted">Enter the admin code you were given. Papers you add here appear on the public site straight away.</p>
+      <form id="loginForm" autocomplete="off">
+        <label class="field" for="code">Admin code</label>
+        <input id="code" name="code" type="password" required autocomplete="current-password" spellcheck="false">
+        <p class="form-msg" id="loginMsg" role="alert"></p>
+        <button class="btn btn-primary" type="submit">Sign in</button>
+      </form>
+    </section>
+
+    <!-- ============ DASHBOARD ============ -->
+    <div id="dash" hidden>
+      <section class="card-box" aria-labelledby="addTitle">
+        <h1 id="addTitle">Add a question paper</h1>
+        <p class="muted">Pick the course, describe the paper, then upload the PDF or paste a Google Drive link. You can add papers at any time.</p>
+
+        <form id="addForm" class="grid-form" autocomplete="off">
+          <div class="f full">
+            <label class="field" for="fCourse">Course</label>
+            <select id="fCourse" name="course" required></select>
+          </div>
+          <div class="f full">
+            <label class="field" for="fSubject">Subject / paper name</label>
+            <input id="fSubject" name="subject" type="text" maxlength="120" required placeholder="e.g. Financial Accounting">
+          </div>
+          <div class="f">
+            <label class="field" for="fExam">Exam type</label>
+            <select id="fExam" name="exam" required></select>
+          </div>
+          <div class="f">
+            <label class="field" for="fSem">Semester <span class="opt">(optional)</span></label>
+            <select id="fSem" name="semester"></select>
+          </div>
+          <div class="f">
+            <label class="field" for="fSession">Exam month and year</label>
+            <input id="fSession" name="session" type="month" required min="2000-01">
+          </div>
+
+          <fieldset class="f full source">
+            <legend class="field">Paper file</legend>
+            <div class="seg" role="radiogroup" aria-label="How to add the paper">
+              <label><input type="radio" name="source" value="file" checked> Upload a PDF</label>
+              <label><input type="radio" name="source" value="link"> Google Drive link</label>
+            </div>
+            <div id="srcFile">
+              <input id="fFile" name="file" type="file" accept="application/pdf,.pdf">
+              <p class="muted small">PDF only, up to 4 MB. For a larger or scanned paper, upload it to Google Drive and use the link option.</p>
+            </div>
+            <div id="srcLink" hidden>
+              <input id="fUrl" name="url" type="url" inputmode="url" placeholder="https://drive.google.com/file/d/..." maxlength="500">
+              <p class="muted small">Share the file as &ldquo;Anyone with the link can view&rdquo; first, or students will not be able to open it.</p>
+            </div>
+          </fieldset>
+
+          <div class="f full">
+            <p class="form-msg" id="addMsg" role="alert"></p>
+            <button class="btn btn-primary" type="submit" id="addBtn">Add paper</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="card-box" aria-labelledby="listTitle">
+        <div class="list-head">
+          <h2 id="listTitle">Papers added <span class="count" id="listCount"></span></h2>
+          <div class="list-tools">
+            <label class="sr" for="listFilter">Filter the list</label>
+            <input id="listFilter" type="search" placeholder="Filter by subject or course">
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="table" id="listTable">
+            <thead><tr><th>Subject</th><th>Course</th><th>Exam</th><th>Added</th><th><span class="sr">Actions</span></th></tr></thead>
+            <tbody id="listBody"></tbody>
+          </table>
+        </div>
+        <p class="muted center" id="listEmpty" hidden>No papers added yet. Papers you add above will be listed here.</p>
+      </section>
+    </div>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="assets/data.js"></script>
+  <script src="assets/admin.js"></script>
+</body>
+</html>

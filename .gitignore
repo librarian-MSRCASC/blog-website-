@@ -1,5 +1,7 @@
-.claude/
-.vercel/
 node_modules/
+.vercel/
+.claude/
+.data/
+.env*
 .DS_Store
 Thumbs.db

@@ -1,0 +1,19 @@
+{
+  "name": "msrcasc-digital-library",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Library & Information Centre website with an admin page for adding question papers",
+  "scripts": {
+    "dev": "node scripts/dev-server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.2"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.3"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

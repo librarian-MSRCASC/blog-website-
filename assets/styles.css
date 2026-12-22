@@ -273,3 +273,13 @@ address.c-value { font: 400 1rem/1.55 var(--font-body); color: var(--ink); }
   *, *::before, *::after { transition: none !important; animation: none !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* ===== Recently added papers ===== */
+.added-tools { display: grid; gap: .6rem; }
+.added-tools select, .added-tools input { width: 100%; min-height: 46px; padding: .6rem .85rem; border: 1px solid #cfc7d6; border-radius: var(--radius); font: inherit; color: var(--ink); background: #fff; }
+.added-tools select:focus, .added-tools input:focus { outline: 3px solid var(--orange); outline-offset: 1px; border-color: transparent; }
+.added-more { display: flex; justify-content: center; margin-top: 1.2rem; }
+.paper .avatar { font-size: .8rem; }
+@media (min-width: 720px) { .added-tools { grid-template-columns: 1fr 1fr; } }
+.added-count { margin: 1.4rem 0 .9rem; color: var(--dim); }
+.added-count strong { color: var(--ink); }

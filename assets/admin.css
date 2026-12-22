@@ -1,0 +1,51 @@
+/* Admin page. Uses the tokens and components from styles.css. */
+.admin-page { background: var(--bg); }
+.bar-actions { display: flex; align-items: center; gap: 1rem; }
+.bar-link { background: none; border: 0; padding: .4rem 0; font: 600 .75rem var(--font-ui); letter-spacing: .12em; text-transform: uppercase; color: var(--lav); text-decoration: none; }
+.bar-link:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+.brand-text small { display: block; }
+
+.admin-main { padding: 2rem 0 3rem; display: grid; gap: 1.5rem; }
+.card-box { background: #fff; border: 1px solid var(--line); border-top: 3px solid var(--raspberry); border-radius: var(--radius); box-shadow: var(--shadow); padding: 1.5rem 1.4rem; }
+.card-box.narrow { max-width: 30rem; margin: 2rem auto; width: 100%; }
+.card-box h1, .card-box h2 { font-size: 1.45rem; font-weight: 400; color: var(--plum); }
+.muted { color: var(--dim); margin-top: .5rem; }
+.muted.small { font-size: .9rem; margin-top: .4rem; }
+.center { text-align: center; padding: 1.5rem 0 .5rem; }
+.notice { padding: .9rem 1.1rem; border-radius: var(--radius); border: 1px solid; }
+.notice.warn { background: #fff6e8; border-color: #e8c98f; color: #6b4300; }
+
+.field { display: block; margin: 0 0 .4rem; font: 700 .68rem var(--font-ui); letter-spacing: .14em; text-transform: uppercase; color: var(--plum); }
+.opt { font-weight: 500; letter-spacing: .04em; text-transform: none; color: var(--dim); }
+.admin-page input[type="text"], .admin-page input[type="password"], .admin-page input[type="url"], .admin-page input[type="month"],
+.admin-page input[type="search"], .admin-page input[type="file"], .admin-page select {
+  width: 100%; min-height: 46px; padding: .6rem .85rem; border: 1px solid #cfc7d6; border-radius: var(--radius); font: inherit; color: var(--ink); background: #fff;
+}
+.admin-page input:focus, .admin-page select:focus { outline: 3px solid var(--orange); outline-offset: 1px; border-color: transparent; }
+#loginForm { margin-top: 1.2rem; display: grid; gap: .3rem; }
+.form-msg { min-height: 1.4rem; margin: .5rem 0; font-weight: 600; color: #b3261e; }
+.form-msg.ok { color: var(--ok); }
+
+.grid-form { display: grid; gap: 1.1rem; margin-top: 1.3rem; }
+.grid-form fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+.seg { display: flex; flex-wrap: wrap; gap: .5rem 1.4rem; margin-bottom: .8rem; }
+.seg label { display: inline-flex; gap: .45rem; align-items: center; font-weight: 600; cursor: pointer; }
+.seg input { accent-color: var(--raspberry); width: 1.1rem; height: 1.1rem; }
+@media (min-width: 720px) {
+  .grid-form { grid-template-columns: repeat(3, 1fr); }
+  .grid-form .full { grid-column: 1 / -1; }
+}
+
+.list-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .8rem; margin-bottom: 1rem; }
+.count { font: 600 .8rem var(--font-ui); color: var(--dim); letter-spacing: .04em; }
+.list-tools { min-width: min(100%, 18rem); }
+.table-wrap { overflow-x: auto; }
+.table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+.table th { text-align: left; font: 700 .66rem var(--font-ui); letter-spacing: .13em; text-transform: uppercase; color: var(--plum); padding: .55rem .7rem; border-bottom: 2px solid var(--line); white-space: nowrap; }
+.table td { padding: .7rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+.table td small { display: block; color: var(--dim); }
+.table .act { white-space: nowrap; text-align: right; }
+.table .act a, .table .act button { margin-left: .9rem; }
+.danger { color: #b3261e; }
+.danger:hover { color: #7f1a15; }
+.pill-tag { display: inline-block; font: 700 .62rem var(--font-ui); letter-spacing: .1em; text-transform: uppercase; padding: .15rem .5rem; border-radius: 99px; background: var(--lav); color: var(--indigo); }

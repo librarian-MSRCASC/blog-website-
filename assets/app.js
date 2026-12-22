@@ -169,6 +169,48 @@
     var again = grid.querySelector('.pin[data-id="' + id + '"]'); if (again) again.focus();
   });
 
+  /* ---------- papers added through the admin page ---------- */
+  (function () {
+    var section = $("#added"); if (!section || !window.fetch) return;
+    var MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+    var PAGE = 12, shown = PAGE, added = [];
+    var byId = {}; PAPERS.forEach(function (p) { byId[p.id] = p; });
+    var courseSel = $("#addedCourse"), search = $("#addedSearch"), list = $("#addedGrid"), more = $("#addedMore"), tally = $("#addedCount");
+
+    function when(s) { var m = /^(\d{4})-(\d{2})$/.exec(s || ""); return m ? MONTHS[Number(m[2]) - 1] + " " + m[1] : ""; }
+    function label(p) { var c = byId[p.course]; return c ? c.name + " (" + (c.scheme === "Autonomous" ? "Autonomous" : "Non-Autonomous") + ")" : p.course; }
+
+    function draw() {
+      var q = search.value.trim().toLowerCase(), c = courseSel.value;
+      var rows = added.filter(function (p) { return (!c || p.course === c) && (!q || p.subject.toLowerCase().indexOf(q) > -1); });
+      list.innerHTML = rows.slice(0, shown).map(function (p) {
+        var sub = [label(p), p.semester ? "Semester\u00a0" + p.semester : "", when(p.session)].filter(Boolean).join(" \u00b7 ");
+        return '<li class="card paper"><a class="paper-link" href="' + esc(p.url) + '" target="_blank" rel="noopener" aria-label="' + esc(p.subject + ", " + p.exam + ". Opens in a new tab") + '">' +
+          '<span class="avatar" aria-hidden="true">' + (p.source === "file" ? "PDF" : "Drive") + "</span>" +
+          '<span class="card-body"><span class="card-title">' + esc(p.subject) + "</span>" +
+          '<span class="card-sub">' + esc(sub) + "</span>" +
+          '<span class="card-tag">' + esc(p.exam) + "</span></span></a>" +
+          '<span class="chev" aria-hidden="true">' + ARROW + "</span></li>";
+      }).join("");
+      more.hidden = rows.length <= shown;
+      tally.innerHTML = rows.length ? "Showing <strong>" + Math.min(shown, rows.length) + "</strong> of " + rows.length + " added paper" + (rows.length > 1 ? "s" : "") : "No added paper matches that search";
+    }
+
+    fetch("/api/papers", { headers: { Accept: "application/json" } }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+      if (!j || !j.papers || !j.papers.length) return;
+      added = j.papers;
+      var ids = added.map(function (p) { return p.course; }).filter(function (v, i, a) { return a.indexOf(v) === i; });
+      courseSel.innerHTML = '<option value="">All courses</option>' + ids.map(function (id) { return '<option value="' + esc(id) + '">' + esc(label({ course: id })) + "</option>"; }).join("");
+      section.hidden = false;
+      var nav = $("#navAdded"); if (nav) nav.hidden = false;
+      draw();
+    }).catch(function () { /* no database yet: the page simply has no added papers section */ });
+
+    courseSel.addEventListener("change", function () { shown = PAGE; draw(); });
+    search.addEventListener("input", function () { shown = PAGE; draw(); });
+    more.addEventListener("click", function () { shown += PAGE; draw(); });
+  })();
+
   /* ---------- hero search with suggestions ---------- */
   var heroForm = $("#heroForm"), heroInput = $("#heroInput"), heroList = $("#heroList");
   var active = -1;
